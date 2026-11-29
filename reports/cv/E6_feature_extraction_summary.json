@@ -1,0 +1,30 @@
+{
+  "n_rows": 4439,
+  "n_train": 3218,
+  "n_test": 1221,
+  "n_features_total": 93,
+  "group_sizes": {
+    "dist": 21,
+    "bright": 20,
+    "spatial": 11,
+    "combined": 52,
+    "combined_unmasked": 51
+  },
+  "duplicate_ids": 0,
+  "missing_images": 0,
+  "infinite_values": 0,
+  "deterministic_reextract_subset": true,
+  "n_reextracted": 30,
+  "config_hash": "4e2e26cf8801",
+  "cache_sha256_16": "4994d0fce4c0ee55",
+  "consistency_with_csv_means": {
+    "b11": {
+      "pearson_r": 0.9998393774389401,
+      "median_abs_diff": 0.0005666799508337317
+    },
+    "b12": {
+      "pearson_r": 0.9998684383410735,
+      "median_abs_diff": 0.0005322224458181105
+    }
+  }
+}

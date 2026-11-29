@@ -1,0 +1,20 @@
+# E9: multi-task MLP (shared encoder + 5 heads) on 29 base + 91 engineered chip features.
+# Outer validation = data/processed/folds_v1.csv (seeds/folds from configs/cv.yaml).
+# Early stopping on an inner site-grouped holdout (inner fold 0 of the E4 rule).
+experiment: E9_mtl
+run_root: outputs/models/E9_mtl
+hidden: [256, 128]       # shared encoder widths (Linear -> LayerNorm -> GELU -> Dropout)
+head_hidden: 64          # each target head: Linear(128, 64) -> GELU -> Linear(64, 1)
+dropout: 0.2
+batch_size: 256
+max_epochs: 300
+patience: 30             # epochs without inner-holdout MCRMSE improvement
+lr: 0.001
+weight_decay: 0.0001
+grad_clip: 1.0
+n_quantiles: 1000        # quantile -> normal transform, fitted on inner-train only
+missing_indicators: true # one indicator per feature with missing values in inner-train
+n_inner: 5
+holdout_fold: 0
+deterministic: true
+refit_full: true         # stage 2: refit preprocessing + fresh model on full outer-train for best_epoch+1 epochs

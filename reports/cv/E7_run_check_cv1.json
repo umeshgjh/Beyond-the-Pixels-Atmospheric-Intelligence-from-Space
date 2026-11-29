@@ -1,0 +1,17 @@
+{
+  "earlier_outputs_unchanged": true,
+  "n_protected_files": 175,
+  "chip_cache_reused_without_reextraction": true,
+  "inner_folds_identical_to_E4": true,
+  "candidate_predictions_identical_to_saved": {
+    "F0": true,
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true
+  },
+  "selections_reproduced_from_saved_inner_rmse": true,
+  "runtime_s": 869.8,
+  "n_model_fits": 2700
+}

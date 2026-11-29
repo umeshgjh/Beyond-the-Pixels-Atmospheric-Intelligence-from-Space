@@ -1,0 +1,8 @@
+# Site-grouped cross-validation. Folds are generated once from this config,
+# saved to `folds_path`, and reused by every model. Changing anything here
+# changes the folds: bump `version` so old OOF files are not compared to new ones.
+version: 1
+group_col: site_key
+n_splits: 5
+seeds: [0, 1, 2]          # one GroupKFold(shuffle=True) repeat per seed
+folds_path: data/processed/folds_v1.csv

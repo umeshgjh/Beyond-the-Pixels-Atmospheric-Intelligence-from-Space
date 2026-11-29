@@ -1,0 +1,6 @@
+,rmse_t_ch4,rmse_t_no2,rmse_t_co,rmse_t_aai,rmse_t_firms,mcrmse
+E6a_dist,14/15,3/15,6/15,8/15,12/15,12/15
+E6b_bright,8/15,2/15,8/15,9/15,14/15,14/15
+E6c_spatial,7/15,9/15,12/15,10/15,13/15,13/15
+E6d_combined,11/15,1/15,8/15,9/15,14/15,14/15
+E6e_combined_unmasked,8/15,5/15,8/15,11/15,14/15,15/15

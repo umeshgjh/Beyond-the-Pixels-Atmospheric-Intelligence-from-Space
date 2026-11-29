@@ -1,0 +1,20 @@
+{
+  "earlier_outputs_unchanged": true,
+  "n_protected_files": 94,
+  "chip_cache": "data/processed/chip_features_v1.parquet",
+  "chip_config_hash": "4e2e26cf8801",
+  "inner_folds_identical_to_E4": {
+    "E6a_dist": true,
+    "E6b_bright": true,
+    "E6c_spatial": true,
+    "E6d_combined": true,
+    "E6e_combined_unmasked": true
+  },
+  "runtime_s": {
+    "E6a_dist": 119.6,
+    "E6b_bright": 129.9,
+    "E6c_spatial": 121.8,
+    "E6d_combined": 154.1,
+    "E6e_combined_unmasked": 152.7
+  }
+}

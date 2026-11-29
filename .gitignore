@@ -1,0 +1,76 @@
+# ---------------------------------------------------------------------------
+# Competition data and anything derived from it (license-restricted; never commit)
+# ---------------------------------------------------------------------------
+data/obscura/
+data/raw/*
+data/interim/*
+data/processed/*
+*.tif
+*.tiff
+
+# Generated outputs: OOF predictions (keyed by sample_id), models, checkpoints,
+# submissions (test predictions) and analysis intermediates
+outputs/models/*
+outputs/oof/*
+outputs/submissions/*
+outputs/analysis/
+*.pt
+*.ckpt
+*.ubj
+*.pkl
+*.npy
+
+# Keep empty-directory placeholders
+!**/.gitkeep
+
+# Real satellite imagery from the competition chips (redistribution / site-identification risk)
+reports/figures/10_example_chips.png
+
+# Per-site result tables keyed by (anonymised) site identifiers
+reports/cv/E5_t_firms_site_activity_cv1.csv
+reports/cv/E6_per_site_delta_E6d_combined_vs_E4_cv1.csv
+reports/cv/E6_robustness_sites_cv1.csv
+reports/cv/E7_per_site_delta_vs_E4_cv1.csv
+
+# ---------------------------------------------------------------------------
+# Credentials and private configuration
+# ---------------------------------------------------------------------------
+kaggle.json
+**/kaggle.json
+.kaggle/
+.env
+.env.*
+*.pem
+*.key
+
+# ---------------------------------------------------------------------------
+# Logs and temporary files
+# ---------------------------------------------------------------------------
+*.log
+*.tmp
+.*.tmp
+slurm-*.out
+slurm-*.err
+
+# ---------------------------------------------------------------------------
+# Python / tooling
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+.claude/
+
+# ---------------------------------------------------------------------------
+# OS / editor
+# ---------------------------------------------------------------------------
+.DS_Store
+.vscode/
+.idea/

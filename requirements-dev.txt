@@ -1,0 +1,4 @@
+# Test / lint tooling (versions from uv.lock). Equivalent: `uv sync --extra dev`.
+-r requirements.txt
+pytest==9.2.0
+ruff==0.17.6

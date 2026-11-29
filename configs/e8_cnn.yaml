@@ -1,0 +1,25 @@
+# E8: 14-band (26-input-channel) from-scratch CNN, five-target masked regression.
+# Outer validation = data/processed/folds_v1.csv (seeds/folds from configs/cv.yaml).
+# Early stopping uses an inner site-grouped holdout from each outer training partition.
+experiment: E8_cnn14
+image_dir: data/obscura/images
+run_root: outputs/models/E8_cnn14
+downsample: 1            # 1 = full 384x384; 2 = 192x192 block-mean (4x cheaper)
+batch_size: 32
+num_workers: 8           # does not affect results (augmentation is seeded per sample)
+max_epochs: 40
+patience: 8
+lr: 0.001
+weight_decay: 0.01
+warmup_epochs: 1
+grad_clip: 1.0
+amp: bf16                # CUDA only; ignored on CPU
+widths: [32, 64, 128, 256]
+blocks_per_stage: 2
+dropout: 0.3
+tta: true                # 8-way dihedral test-time augmentation for final predictions
+norm_n_chips: 256        # chips sampled (inner-train only) to fit per-band mean/std
+norm_n_pixels: 4096      # valid pixels sampled per chip
+n_inner: 5               # inner GroupKFold on the outer training partition (E4 rule) ...
+holdout_fold: 0          # ... whose fold 0 is the early-stopping holdout
+deterministic: true

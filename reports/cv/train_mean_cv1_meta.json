@@ -1,0 +1,12 @@
+{
+  "model": "train_mean",
+  "cv_version": 1,
+  "folds_hash": "23886db1ec86",
+  "n_splits": 5,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "oof_mcrmse_mean": 1.0096738576318336
+}

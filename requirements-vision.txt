@@ -1,0 +1,7 @@
+# Neural-network experiments: E8 (14-band CNN), E9 (multi-task MLP), final E9 + 80:20 blend.
+# torch 2.11.0 is the version actually used: CPU wheel locally (macOS, Python 3.11) for E9 and
+# the final blend; 2.11.0+cu128 on the NVIDIA A40 GPU host for E8.
+# NOTE: uv.lock's optional `vision` extra pins torch 2.15.0, which was never used for any result.
+# For CUDA builds install torch from the PyTorch index matching your CUDA version.
+-r requirements.txt
+torch==2.11.0
